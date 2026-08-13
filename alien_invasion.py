@@ -138,6 +138,7 @@ class AlienInvasion:
         # Reset the stats.
         self.stats.reset_stats()
         self.sb._prep_score()
+        self.sb.prep_ship()
         
         # Gid rid of any remaining bullets and aliens.
         self.aliens.empty()
